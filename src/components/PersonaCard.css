@@ -1,0 +1,290 @@
+.persona-card-wrapper {
+  display: flex;
+  gap: 29px;
+  align-items: flex-start;
+}
+
+.persona-card-left {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  align-items: center;
+  width: 625px;
+  flex-shrink: 0;
+}
+
+.persona-card-right {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 32px;
+  align-items: flex-start;
+  min-width: 0;
+}
+
+/* Profile Card */
+.persona-profile-card {
+  background: #1e1a1a;
+  border-radius: 10px;
+  padding: 48px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+  align-items: center;
+  width: 619px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.persona-name-large {
+  font-family: 'Manrope', sans-serif;
+  font-weight: 800;
+  font-size: 48px;
+  line-height: normal;
+  color: #ece7f6;
+  text-align: center;
+  margin: 0;
+}
+
+.persona-image-container-large {
+  width: 409px;
+  height: 409px;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.persona-image-large {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  border: none;
+}
+
+.persona-placeholder-large {
+  width: 409px;
+  height: 409px;
+  border-radius: 50%;
+  background: #252525;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #9f9f9f;
+  border: 2px solid #1e1a1a;
+}
+
+.persona-placeholder-large svg {
+  width: 150px;
+  height: 150px;
+}
+
+.persona-details {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: flex-start;
+  width: 100%;
+  padding: 0 48px;
+}
+
+.detail-row {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  width: 100%;
+}
+
+.detail-label {
+  font-family: 'Manrope', sans-serif;
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 44px;
+  color: #9f9f9f;
+  text-transform: uppercase;
+  width: 193px;
+  flex-shrink: 0;
+}
+
+.detail-value {
+  font-family: 'Manrope', sans-serif;
+  font-weight: 500;
+  font-size: 32px;
+  line-height: normal;
+  color: #eaebf6;
+  flex: 1;
+}
+
+/* Section Cards */
+.persona-section-card {
+  background: #1e1a1a;
+  border-radius: 15px;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: flex-start;
+  width: 100%;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.section-title {
+  font-family: 'Manrope', sans-serif;
+  font-weight: 800;
+  font-size: 36px;
+  line-height: normal;
+  color: #9f9f9f;
+  margin: 0;
+}
+
+.section-content {
+  font-family: 'Manrope', sans-serif;
+  font-weight: 500;
+  font-size: 32px;
+  line-height: 1.5;
+  color: #eaebf6;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  margin: 0;
+}
+
+.section-content.placeholder {
+  color: #9f9f9f;
+  font-style: italic;
+}
+
+/* Bullet Lists */
+.bullet-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: flex-start;
+  width: 100%;
+}
+
+.bullet-item {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  width: 100%;
+}
+
+.bullet-item .bullet {
+  font-family: 'Manrope', sans-serif;
+  font-weight: 800;
+  font-size: 36px;
+  color: #fdfdfd;
+  flex-shrink: 0;
+  line-height: 1;
+}
+
+.bullet-text {
+  font-family: 'Manrope', sans-serif;
+  font-weight: 500;
+  font-size: 32px;
+  line-height: 1.5;
+  color: #eaebf6;
+  flex: 1;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  margin: 0;
+}
+
+.bullet-text.placeholder {
+  color: #9f9f9f;
+  font-style: italic;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .persona-card-wrapper {
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .persona-card-left {
+    width: 100%;
+  }
+
+  .persona-profile-card {
+    width: 100%;
+    max-width: 619px;
+    margin: 0 auto;
+  }
+
+  .persona-image-container-large,
+  .persona-placeholder-large {
+    width: 300px;
+    height: 300px;
+  }
+
+  .persona-name-large {
+    font-size: 36px;
+  }
+
+  .section-title {
+    font-size: 28px;
+  }
+
+  .section-content {
+    font-size: 24px;
+  }
+
+  .detail-label {
+    font-size: 20px;
+    width: 150px;
+  }
+
+  .detail-value {
+    font-size: 24px;
+  }
+
+  .bullet-text {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 768px) {
+  .persona-profile-card {
+    padding: 32px 20px;
+  }
+
+  .persona-details {
+    padding: 0 20px;
+  }
+
+  .persona-section-card {
+    padding: 24px;
+  }
+
+  .persona-image-container-large,
+  .persona-placeholder-large {
+    width: 250px;
+    height: 250px;
+  }
+
+  .persona-name-large {
+    font-size: 32px;
+  }
+
+  .section-title {
+    font-size: 24px;
+  }
+
+  .section-content {
+    font-size: 20px;
+  }
+
+  .detail-label {
+    font-size: 18px;
+    width: 120px;
+  }
+
+  .detail-value {
+    font-size: 20px;
+  }
+
+  .bullet-text {
+    font-size: 20px;
+  }
+}
